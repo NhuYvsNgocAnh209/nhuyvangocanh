@@ -1,0 +1,10 @@
+@charset "utf-8";
+/* CSS Document */
+*{
+	margin: auto;
+}
+.Khung{
+	width: 900px;
+	background: #FFBCBD;
+	height: 822px;
+}
